@@ -15,3 +15,4 @@ class RepProb
 {
     public string Repp(string x) => x.Trim().Replace(" ", "");
 }
+// z gbljfc
